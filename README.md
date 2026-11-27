@@ -51,7 +51,7 @@ I build clean, fast, and accessible web interfaces using modern technologies. Cu
 
 ### 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Julia%20Roxana%20Natera-blue?style=flat-square&logo=linkedin)](# 👋 Hi, I'm Julia Roxana Natera (JR)
+[![LinkedIn](https://www.linkedin.com/in/julia-roxana-natera-ch/)](# 👋 Hi, I'm Julia Roxana Natera (JR)
 
 **Web Developer · AWS · Learning Cybersecurity & Linux**
 
