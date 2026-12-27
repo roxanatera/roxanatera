@@ -1,116 +1,59 @@
-# 👋 Hi, I'm Julia Roxana Natera (JR)
+# Julia Roxana Natera
 
-**Web Developer · AWS · Learning Cybersecurity & Linux**
+**Analista SOC junior · Blue Team · Detección con Wazuh y Splunk**
 
-I build clean, fast, and accessible web interfaces using modern technologies. Currently expanding into cybersecurity and Linux — learning by doing, one commit at a time.
+Sevilla, España · Remoto o híbrido · Busco prácticas o primer empleo
 
----
+Monto laboratorios, los ataco y compruebo si mis detecciones funcionan. Vengo del desarrollo web, así que también entiendo las aplicaciones que hay que proteger.
 
-### 🛠️ Tech Stack
+[LinkedIn](https://www.linkedin.com/in/julia-roxana-natera-ch/) · [Portfolio](https://roxanatera.github.io/) · [Email](mailto:juliarnaterach@gmail.com)
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="40" height="40" alt="Go"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="40" height="40" alt="Kubernetes"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="40" height="40" alt="AWS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/>
-</p>
+## Proyectos destacados
 
-**Currently learning:** Linux Security · Bash Scripting · Cybersecurity
+### [Lab Espejo: detección de ataques en Active Directory](https://github.com/roxanatera/lab-espejo-wazuh)
+Dominio Windows monitorizado con Wazuh y Sysmon, y atacado desde Kali.
+- 6 reglas propias mapeadas a MITRE ATT&CK, verificadas con 58 alertas en el laboratorio.
+- Detecta AS-REP roasting, fuerza bruta SMB, PowerShell ofuscado y altas en grupos con privilegios.
 
----
+`Wazuh` `Sysmon` `Active Directory` `MITRE ATT&CK`
 
-### 🚀 Currently working on
+### [Detección de borrado masivo en una NAS](https://github.com/roxanatera/wazuh-nas-homelab)
+SIEM doméstico que vigila una NAS y avisa por Telegram ante una posible señal de ransomware.
+- Alerta de cambios masivos probada de principio a fin, desde el borrado hasta el aviso en el móvil.
+- Decisiones de diseño y limitaciones documentadas.
 
-- 🔐 Linux & Cybersecurity fundamentals (KodeKloud — 61% complete)
-- 🌐 Personal portfolio with Astro & Tailwind CSS
-- 🐧 Linux Security Toolkit — Bash scripts for system auditing
+`Wazuh 5` `Docker` `Python` `Raspberry Pi`
 
-  ### 📚 Ruta de aprendizaje
-- 🟡 KodeKloud — DevOps Engineer
-- 🔵 TryHackMe — Pre-Security y Fundamentos Web
-- 🔴 HackTheBox Academy — Ruta Penetration Tester (→ CPTS)
-- 🏛️ Especialización en Ciberseguridad — Cámara de Comercio de Sevilla (Sep 2026)
+### [Triaje de phishing en un SOC simulado](https://github.com/roxanatera/soc-simulator-phishing)
+Investigación de alertas en el SOC Simulator de TryHackMe, desde la cola hasta el informe de cierre.
+- Indicadores de compromiso, línea temporal y correlación de eventos en Splunk.
+- Contraste con VirusTotal, urlscan.io y AbuseIPDB.
 
----
+`Splunk` `Threat intelligence` `Phishing`
 
-### 📌 Featured Projects
+### Más proyectos
 
-- 🌐 [Portfolio](https://github.com/roxanatera/portfolio-cybersecurity) — Personal portfolio built with Astro & Tailwind CSS
-- 🐧 [Linux Security Toolkit](https://github.com/roxanatera/linux-security-toolkit) — Bash scripts for Linux auditing & security
-- 🧠 [System Info App](https://github.com/roxanatera/systeminfo) — Lightweight system information app built in Go
+| Proyecto | Qué demuestra |
+|---|---|
+| [Monitorización con Grafana y Loki](https://github.com/roxanatera/monitorizacion-gns3) | Logs centralizados y alertas de fuerza bruta SSH |
+| [Chatbot vulnerable](https://github.com/roxanatera/chatbot-vulnerable) | Prompt injection: 3 hallazgos documentados y corregidos |
+| [ColddBox Easy](https://github.com/roxanatera/colddbox-ethical-hacking) | Pentesting en laboratorio, de la enumeración a root |
+| [SystemGuard](https://github.com/roxanatera/systemguard) | Auditoría de servicios Linux con Bash |
 
----
+## Herramientas
 
-### 📫 Connect
+| Área | Tecnologías |
+|---|---|
+| **SIEM y detección** | Wazuh, Splunk, Sysmon, MITRE ATT&CK, Grafana, Loki |
+| **Investigación** | VirusTotal, urlscan.io, AbuseIPDB, The Sleuth Kit |
+| **Sistemas y redes** | Linux, Windows Server, Active Directory, iptables, Nmap |
+| **Automatización y cloud** | Python, Bash, Go, Docker, AWS, Git |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Julia%20Roxana%20Natera-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/julia-roxana-natera-ch/)(# 👋 Hi, I'm Julia Roxana Natera (JR)
+## Formación
 
-**Web Developer · AWS · Learning Cybersecurity & Linux**
-
-I build clean, fast, and accessible web interfaces using modern technologies. Currently expanding into cybersecurity and Linux — learning by doing, one commit at a time.
+- **Especialización en Ciberseguridad**, EUSA, Sevilla (en curso)
+- **Desarrollo de Aplicaciones Web (DAW)**, ILERNA (2021-2024)
 
 ---
 
-### 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="40" height="40" alt="Go"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="40" height="40" alt="Kubernetes"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="40" height="40" alt="AWS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/>
-</p>
-
-**Currently learning:** Linux Security · Bash Scripting · Cybersecurity
-
----
-
-### 🚀 Currently working on
-- 🔐 Linux & Cybersecurity fundamentals (KodeKloud)
-- 🌐 Personal portfolio with Astro & Tailwind CSS
-- 🐧 Linux Security Toolkit — Bash scripts for system auditing
-
-### 📚 Learning path
-- 🟡 KodeKloud — DevOps Engineer
-- 🔵 TryHackMe — Pre-Security & Web Fundamentals
-- 🔴 HackTheBox Academy — Penetration Tester path (→ CPTS)
-- 🏛️ Specialization in Cybersecurity — Seville Chamber of Commerce (Sep 2026)
-
----
-
-### 📌 Featured Projects
-
-- 🌐 [Portfolio](https://github.com/roxanatera/portfolio-cybersecurity) — Personal portfolio built with Astro & Tailwind CSS
-- 🐧 [Linux Security Toolkit](https://github.com/roxanatera/linux-security-toolkit) — Bash scripts for Linux auditing & security
-- 🧠 [System Info App](https://github.com/roxanatera/systeminfo) — Lightweight system information app built in Go
-
----
-
-### 📫 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Julia%20Roxana%20Natera-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/julia-roxana-natera-ch/)
-[![GitHub](https://img.shields.io/badge/GitHub-roxanatera-black?style=flat-square&logo=github)](https://github.com/roxanatera)
-
----
-
-*Building the future web · Protecting it from the first commit.*
-[![GitHub](https://img.shields.io/badge/GitHub-roxanatera-black?style=flat-square&logo=github)](https://github.com/roxanatera)
-
----
-
-*Building the future web · Protecting it from the first commit.*
+**In English:** Junior SOC analyst based in Seville, Spain, with a web development background. I build detection labs with Wazuh, Sysmon and Splunk, and test them with simulated attacks. Open to internships and entry-level roles, remote or hybrid.
