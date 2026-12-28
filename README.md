@@ -1,6 +1,6 @@
 # Julia Roxana Natera
 
-**Analista SOC junior · Blue Team · Detección con Wazuh y Splunk**
+**Estudiante de Ciberseguridad · Orientada a SOC y Blue Team**
 
 Sevilla, España · Remoto o híbrido · Busco prácticas o primer empleo
 
@@ -56,4 +56,4 @@ Investigación de alertas en el SOC Simulator de TryHackMe, desde la cola hasta 
 
 ---
 
-**In English:** Junior SOC analyst based in Seville, Spain, with a web development background. I build detection labs with Wazuh, Sysmon and Splunk, and test them with simulated attacks. Open to internships and entry-level roles, remote or hybrid.
+**In English:** Cybersecurity student based in Seville, Spain, focused on SOC and Blue Team, with a web development background. I build detection labs with Wazuh and Sysmon, test them with simulated attacks, and practise alert triage with Splunk. Open to internships and entry-level roles, remote or hybrid.
